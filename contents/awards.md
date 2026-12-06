@@ -5,6 +5,7 @@
 
 #### Competitions & Awards
 
+- **Third Prize**, 2026 Information Security Works Competition, **EncDB: Encrypted Database Retrieval System**, August 2026.
 - **National Second Prize**, The 16th Chinese Mathematics Competitions (CMC), Non-mathematics Category A, 2024.
 - **Second Prize**, USTC Robogame Robot Competition, Competitive Group, 2025.
 
